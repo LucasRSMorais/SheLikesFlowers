@@ -1,0 +1,47 @@
+
+.hero-content {
+  position: absolute;
+  z-index: 5;
+  top: 42%;
+  left: 50%;
+  width: min(90%, 650px);
+  transform: translate(-50%, -50%);
+  text-align: center;
+  pointer-events: none;
+}
+
+.hero-eyebrow {
+  display: block;
+  margin-bottom: 14px;
+  color: #76c99b;
+  font-size: 0.72rem;
+  letter-spacing: 5px;
+  text-transform: uppercase;
+}
+
+.hero-content h1 {
+  color: #f2d8d0;
+  font-family: Georgia, serif;
+  font-size: clamp(2.4rem, 7vw, 4.8rem);
+  font-weight: 400;
+  text-shadow: 0 0 25px rgba(181, 9, 37, 0.3);
+}
+
+.hero-content p {
+  max-width: 430px;
+  margin: 16px auto 0;
+  color: #c0c9c1;
+  font-size: 0.95rem;
+  line-height: 1.8;
+}
+
+@media (max-width: 600px) {
+  .hero-content {
+    top: 38%;
+  }
+
+  .hero-eyebrow {
+    letter-spacing: 3px;
+    font-size: 0.65rem;
+  }
+}
