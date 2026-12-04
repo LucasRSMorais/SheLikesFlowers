@@ -30,7 +30,7 @@ img {
   min-height: 100vh;
 }
 
-.main-experience {
+/* .main-experience {
   position: relative;
   display: flex;
   align-items: center;
@@ -39,4 +39,19 @@ img {
   min-height: 100vh;
   overflow: hidden;
   isolation: isolate;
+} */
+
+
+.garden-hero {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  overflow: hidden;
+  isolation: isolate;
+}
+
+body {
+  overflow-x: hidden;
 }
